@@ -30,11 +30,11 @@ export default function FloatingHearts() {
   }, []);
 
   return (
-    <div className="fixed inset-0 pointer-events-none z-10 overflow-hidden">
+    <div className="fixed inset-0 pointer-events-none select-none z-0 overflow-hidden">
       {hearts.map((heart) => (
         <div
           key={heart.id}
-          className="absolute bottom-0"
+          className="absolute bottom-0 pointer-events-none select-none"
           style={{
             left: `${heart.left}%`,
             fontSize: `${heart.size}px`,
